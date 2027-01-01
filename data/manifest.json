@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "dataVersion": 3,
   "updatedAt": "2026-10-18T14:25:54+00:00",
-  "checkedAt": "2026-12-31T23:37:56+00:00",
+  "checkedAt": "2027-01-01T23:40:16+00:00",
   "countries": {
     "kr": {
       "2026": {
@@ -15,7 +15,7 @@
       "2027": {
         "dataVersion": 1,
         "updatedAt": "2026-10-18T14:14:00+00:00",
-        "checkedAt": "2026-12-31T23:37:56+00:00",
+        "checkedAt": "2027-01-01T23:40:16+00:00",
         "path": "kr/2027.v1.json",
         "sha256": "ddfa0c1887bd46ecfccf27fa2dc7f37d26ad2576497c7c1f804b816919dac3be"
       },
@@ -162,7 +162,7 @@
       "2028": {
         "dataVersion": 1,
         "updatedAt": "2026-10-18T14:24:03+00:00",
-        "checkedAt": "2026-10-18T14:25:54+00:00",
+        "checkedAt": "2027-01-01T23:40:16+00:00",
         "path": "kr/2028.v1.json",
         "sha256": "33282d067d63c3f2877adf97e6dc4da38f429c1be950b0e0f0a72a94f7d76615"
       }
